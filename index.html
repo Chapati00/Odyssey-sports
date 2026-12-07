@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Odyssey Sports – Scores, News and Stats for Every Sport</title>
+<meta name="description" content="Odyssey Sports puts scores, news, player stats, and every team's division in one place for the NFL, college football, NBA, NHL, MLB, tennis, soccer, MMA, and cricket.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#050506">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Odyssey Sports">
+<meta property="og:title" content="Odyssey Sports – Scores, News and Stats for Every Sport">
+<meta property="og:description" content="Scores, news, player stats, and every team's division in one place. Search any team or player.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Odyssey Sports","description":"Scores, news, player stats, and team divisions for the NFL, college football, NBA, NHL, MLB, tennis, soccer, MMA, and cricket.","applicationCategory":"SportsApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060913;--card:rgba(14,20,38,.72);--tx:#fff6ec;--mut:#aab2c4;--ac:#ff7a18;--ac2:#ffc531;--g:#6f86b8;--ln:rgba(255,122,24,.26);box-sizing:border-box}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 'Exo 2',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:hidden}
+.logo,h1,h2,h3,.btn,.chip,.eyebrow{font-family:Orbitron,'Exo 2',system-ui,sans-serif}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+@keyframes hue{to{background-position:300% 0}}
+.grad{background:linear-gradient(90deg,#ff7a18,#ffc531,#ffffff,#ff7a18);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:hue 9s linear infinite}
+.btn{display:inline-block;text-align:center;text-decoration:none;color:#fff;background:linear-gradient(90deg,#f2620f,#a8330a);padding:13px 24px;border-radius:999px;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 0 24px rgba(255,122,24,.42);border:0;cursor:pointer}
+.btn.sm{padding:9px 18px;font-size:12px}
+.btn.ghost{background:rgba(255,255,255,.07);border:1px solid var(--ln);box-shadow:none}
+.btn:hover{filter:brightness(1.1)}
+/* crawl + nav */
+.crawl{position:relative;z-index:41;background:#02030a;border-bottom:1px solid var(--ln);overflow:hidden;white-space:nowrap;padding:7px 0;font:700 11px Orbitron,sans-serif;letter-spacing:.14em;color:#e9d9c6}
+.crawl div{display:inline-block;animation:tick 70s linear infinite}
+.crawl span{margin:0 22px;color:var(--ac)}
+@keyframes tick{to{transform:translateX(-50%)}}
+.nav{position:sticky;top:0;z-index:40;background:rgba(6,9,19,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ln);padding-top:env(safe-area-inset-top,0px)}
+.nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:68px;gap:16px}
+.nl,.nr{display:flex;align-items:center;gap:22px}
+.nr{justify-content:flex-end}
+.nav a.nk{color:var(--mut);text-decoration:none;font-size:14px;letter-spacing:.05em;text-transform:capitalize}
+.nav a.nk:hover{color:var(--ac)}
+.logo{text-align:center;text-decoration:none;font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:17px;line-height:1.05}
+.logo small{display:block;font-size:9px;letter-spacing:.5em;color:var(--mut);margin-top:3px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:#000 center/cover no-repeat;text-align:center}
+.fx{position:absolute;inset:0;width:100%;height:100%;animation:holo 18s ease-in-out infinite alternate}
+@keyframes holo{from{filter:hue-rotate(-10deg)}to{filter:hue-rotate(12deg)}}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s}
+.hero video.on{opacity:.85}
+.shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(6,9,19,.35),rgba(6,9,19,.88) 75%)}
+.hero-in{position:relative;z-index:2;padding:78px 24px 70px}
+.chip{display:inline-flex;gap:8px;align-items:center;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#ffe0c2;border:1px solid var(--ln);background:rgba(255,122,24,.1);padding:7px 14px;border-radius:999px}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--ac);box-shadow:0 0 10px var(--ac)}
+h1{font-size:clamp(38px,7.4vw,100px);line-height:1;margin:22px auto 16px;font-weight:900;letter-spacing:.015em;text-transform:uppercase;max-width:1000px;text-shadow:0 6px 40px rgba(0,0,0,.7)}
+.kinetic{font-family:Orbitron,sans-serif;font-size:clamp(14px,2.2vw,20px);letter-spacing:.12em;text-transform:uppercase;color:#f3efe9;margin:0 0 26px}
+.words{display:inline-block;position:relative;height:1.35em;width:8.6em;vertical-align:-.3em;text-align:left;overflow:hidden;color:var(--ac)}
+.words b{position:absolute;left:0;top:0;opacity:0;transform:translateY(70%);animation:word 10s infinite}
+.words b:nth-child(2){animation-delay:2s}.words b:nth-child(3){animation-delay:4s}.words b:nth-child(4){animation-delay:6s}.words b:nth-child(5){animation-delay:8s}
+@keyframes word{0%{opacity:0;transform:translateY(70%)}3%{opacity:1;transform:none}17%{opacity:1;transform:none}20%{opacity:0;transform:translateY(-70%)}100%{opacity:0}}
+/* scoreboards */
+.boards{display:flex;justify-content:center;align-items:flex-end;gap:16px;margin:8px auto 30px;flex-wrap:wrap}
+.board{width:250px;background:#05070f;border:2px solid #28314d;border-radius:14px;padding:12px 16px;text-align:left;box-shadow:0 0 0 1px #000,0 16px 40px rgba(0,0,0,.6),inset 0 0 30px rgba(255,122,24,.06);font-family:Orbitron,sans-serif}
+.board.big{width:340px;border-color:rgba(255,122,24,.6);box-shadow:0 0 40px rgba(255,122,24,.28),0 16px 40px rgba(0,0,0,.6),inset 0 0 40px rgba(255,122,24,.1)}
+.bh{display:flex;justify-content:space-between;font-size:10px;letter-spacing:.16em;color:#8d97b2;margin-bottom:8px}
+.bh b{color:var(--ac2)}
+.bt{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-top:1px solid #1b2340}
+.bt em{font-style:normal;font-size:14px;letter-spacing:.08em;color:#dfe5f5}
+.bt strong{font-size:28px;color:var(--ac);text-shadow:0 0 14px rgba(255,122,24,.7);min-width:2ch;text-align:right}
+.board.big .bt strong{font-size:38px}
+.board .lo em,.board .lo strong{opacity:.55}
+.lead{max-width:560px;margin:0 auto 26px;color:#e6e9f2;font-size:18px;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.readout{display:flex;justify-content:center;gap:46px;margin-top:42px;flex-wrap:wrap}
+.readout b{display:block;font:900 clamp(26px,4vw,40px) Orbitron,sans-serif;color:var(--ac2)}
+.readout span{color:var(--mut);font-size:13px}
+/* sections */
+.sec{margin-top:90px}
+.sec-h{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:26px;flex-wrap:wrap}
+.eyebrow{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ac);margin-bottom:10px}
+.sec-h h2{margin:0;font-size:clamp(26px,4vw,46px);text-transform:uppercase;letter-spacing:.04em;line-height:1.05}
+.sec-h p{margin:0;color:var(--mut);max-width:420px}
+/* rail */
+.railwrap{position:relative}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 24px 22px;scrollbar-width:none;margin:0 -24px}
+.rail::-webkit-scrollbar{display:none}
+.pc{position:relative;flex:0 0 220px;height:300px;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:20px;border-radius:22px;text-decoration:none;overflow:hidden;border:1px solid var(--ln);background:linear-gradient(160deg,rgba(255,122,24,.2),rgba(14,20,38,.9) 62%);transition:transform .3s,border-color .3s}
+.pc:nth-child(3n+2){background:linear-gradient(160deg,rgba(255,197,49,.18),rgba(14,20,38,.9) 62%)}
+.pc:nth-child(3n){background:linear-gradient(160deg,rgba(111,134,184,.28),rgba(14,20,38,.9) 62%)}
+.pc:hover{transform:translateY(-6px);border-color:var(--ac)}
+.pc i{position:absolute;top:10px;left:16px;font:900 74px/1 Orbitron,sans-serif;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.28);font-style:normal}
+.pc b{font:900 24px Orbitron,sans-serif;text-transform:uppercase;letter-spacing:.04em;line-height:1.1}
+.pc em{font-style:normal;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ac2)}
+.rb{position:absolute;top:50%;z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid var(--ln);background:rgba(6,9,19,.9);color:#fff;font-size:20px;cursor:pointer;display:none}
+.js .rb{display:block}.rb.l{left:-18px}.rb.r{right:-18px}
+/* feature explorer */
+.fxp{display:grid;grid-template-columns:280px 1fr;gap:20px}
+.fxp input{position:absolute;opacity:0;pointer-events:none}
+.fl{display:flex;flex-direction:column;gap:8px}
+.fl label{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--ln);border-radius:16px;cursor:pointer;background:var(--card);transition:background .2s,border-color .2s}
+.fl label span{font:900 15px Orbitron,sans-serif;color:var(--mut)}
+.fl label b{font:700 14px Orbitron,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.fl label:hover{border-color:var(--ac)}
+.fp .pane{display:none;border:1px solid var(--ln);border-radius:22px;padding:30px;background:var(--card);backdrop-filter:blur(10px);min-height:340px;position:relative;overflow:hidden;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.fp .pane::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at 100% 0%,rgba(255,122,24,.18),transparent 60%);pointer-events:none}
+.pane>*{position:relative}
+.pane h3{margin:0 0 10px;font-size:24px;letter-spacing:.05em;text-transform:uppercase;color:var(--ac)}
+.pane p{margin:0;color:var(--mut);font-size:17px}
+.rv{border:1px solid var(--ln);border-radius:16px;padding:18px;background:rgba(0,0,0,.35)}
+#f1:checked ~ .fl label[for=f1],#f2:checked ~ .fl label[for=f2],#f3:checked ~ .fl label[for=f3],#f4:checked ~ .fl label[for=f4],#f5:checked ~ .fl label[for=f5]{background:linear-gradient(90deg,rgba(255,122,24,.22),rgba(255,122,24,.05));border-color:var(--ac)}
+#f1:checked ~ .fl label[for=f1] span,#f2:checked ~ .fl label[for=f2] span,#f3:checked ~ .fl label[for=f3] span,#f4:checked ~ .fl label[for=f4] span,#f5:checked ~ .fl label[for=f5] span{color:var(--ac)}
+#f1:checked ~ .fp .p1,#f2:checked ~ .fp .p2,#f3:checked ~ .fp .p3,#f4:checked ~ .fp .p4,#f5:checked ~ .fp .p5{display:grid}
+.mk .h{font-weight:700;font-size:16px;margin:6px 0 4px}.mk .s{font-size:12px;color:var(--mut)}
+.mk .ln{height:8px;border-radius:4px;background:#222c4a;margin:10px 0}.mk .ln.a{width:92%}.mk .ln.b{width:70%}.mk .ln.c{width:84%}
+.stat{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15px}.stat span{color:var(--mut);font-size:13px}.stat:last-child{border-bottom:0}
+.fake{border:1px solid var(--ln);border-radius:12px;background:rgba(0,0,0,.4);overflow:hidden;font-size:15px}
+.fake .in{padding:12px 14px;border-bottom:1px solid var(--ln)}.fake .in i{display:inline-block;width:2px;height:15px;background:var(--ac);margin-left:2px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.fake .r{display:flex;justify-content:space-between;padding:10px 14px}.fake .r span{color:var(--mut);font-size:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{font:700 11px Orbitron,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--ln);border-radius:999px;background:rgba(255,255,255,.04)}
+.pill{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--ln);border-radius:999px;padding:8px 8px 8px 18px;font-size:14px;color:var(--mut)}
+.pill b{background:linear-gradient(90deg,#f2620f,#a8330a);color:#fff;border-radius:999px;padding:9px 16px;font:700 11px Orbitron,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+/* theater */
+.theater{border:1px solid var(--ln);border-radius:26px;background:#03050c;padding:18px;box-shadow:0 0 60px rgba(255,122,24,.1)}
+.theater input{position:absolute;opacity:0;pointer-events:none}
+.tt{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.tt label{padding:10px 18px;border:1px solid var(--ln);border-radius:999px;cursor:pointer;font:700 12px Orbitron,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+#v1:checked ~ .tt label[for=v1],#v2:checked ~ .tt label[for=v2]{background:linear-gradient(90deg,#f2620f,#a8330a);color:#fff;border-color:transparent}
+.stage .st{display:none}
+#v1:checked ~ .stage .s1,#v2:checked ~ .stage .s2{display:block}
+.stage video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.stage p{margin:12px 4px 2px;color:var(--mut)}
+/* accordion */
+.acc{border-top:1px solid var(--ln)}.acc:last-of-type{border-bottom:1px solid var(--ln)}
+.acc summary{display:flex;align-items:center;gap:20px;padding:24px 4px;cursor:pointer;list-style:none}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary span{font:900 34px Orbitron,sans-serif;color:transparent;-webkit-text-stroke:1px var(--ac);min-width:44px}
+.acc summary b{font:700 clamp(16px,2.4vw,24px) Orbitron,sans-serif;letter-spacing:.05em;text-transform:uppercase}
+.acc summary::after{content:"+";margin-left:auto;font-size:28px;color:var(--ac)}
+.acc[open] summary::after{content:"\2212"}
+.acc p{margin:0 0 26px 68px;color:var(--mut);font-size:17px;max-width:620px}
+/* cta + footer */
+.cta2{position:relative;overflow:hidden;margin-top:90px;border:1px solid var(--ln);border-radius:30px;padding:70px 32px;text-align:center;background:var(--card)}
+.cta2 video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.3}
+.cta2>*{position:relative}
+.cta2 h2{margin:0 0 8px;font-size:clamp(26px,4.4vw,52px);text-transform:uppercase}.cta2 p{margin:0 0 26px;color:#e6e9f2}
+footer{margin-top:70px;border-top:1px solid var(--ln);background:#03050c;overflow:hidden}
+.foot{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px;padding:46px 24px 10px}
+.foot h4{margin:0 0 10px;font:700 12px Orbitron,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ac)}
+.foot p,.foot a{color:var(--mut);font-size:14px;text-decoration:none;display:block;margin:0 0 6px}.foot a:hover{color:var(--ac)}
+.word{font:900 clamp(60px,17vw,240px)/.8 Orbitron,sans-serif;letter-spacing:.04em;text-align:center;color:transparent;-webkit-text-stroke:1px rgba(255,122,24,.35);margin:10px 0 -.08em;user-select:none}
+.legal{text-align:center;color:var(--mut);font-size:12px;padding:14px;border-top:1px solid rgba(255,122,24,.12);position:relative;background:#03050c}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.js .reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+.nl .nk,.nr .nk{display:none}.nav .wrap{grid-template-columns:auto 1fr;height:60px}.nl{display:none}.logo{text-align:left;font-size:14px}
+.fxp{grid-template-columns:1fr}.fl{flex-direction:row;overflow-x:auto;padding-bottom:4px}.fl label{flex:0 0 auto;padding:12px 14px}.fl label span{display:none}
+.fp .pane{grid-template-columns:1fr;padding:22px}
+.foot{grid-template-columns:1fr 1fr}
+.rb{display:none!important}
+.acc p{margin-left:0}
+}
+@media(max-width:560px){.hero-in{padding:52px 16px 50px}.board,.board.big{width:100%;max-width:340px}.readout{gap:26px}.foot{grid-template-columns:1fr}.cta2{padding:44px 20px}.acc summary span{font-size:26px;min-width:34px}}
+@media(prefers-reduced-motion:reduce){.hero video,.cta2 video{display:none}.fx,.grad,.crawl div,.words b,.fake .in i{animation:none}.words b:first-child{opacity:1;transform:none}.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.ai-launch{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:8px;border:0;cursor:pointer;color:#fff;font:700 13px Orbitron,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:13px 18px;border-radius:999px;background:linear-gradient(90deg,#f2620f,#a8330a);box-shadow:0 0 26px rgba(255,122,24,.45),0 10px 30px rgba(0,0,0,.5)}
+.ai-launch span{background:#fff;color:#3a1a02;border-radius:6px;padding:2px 6px;font-size:11px}
+.ai-panel{position:fixed;right:18px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:50;width:min(370px,calc(100vw - 24px));height:min(540px,72vh);display:none;flex-direction:column;background:rgba(6,6,8,.96);border:1px solid var(--ln);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.65),0 0 40px rgba(255,122,24,.15);overflow:hidden;backdrop-filter:blur(14px)}
+.ai-panel.open{display:flex}
+.ai-head{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--ln);font:700 14px Orbitron,sans-serif;letter-spacing:.06em}
+.ai-head i{font-style:normal;font-size:10px;background:var(--ac);color:#021;border-radius:5px;padding:2px 6px}
+.ai-head button{margin-left:auto;background:none;border:0;color:var(--mut);font-size:22px;cursor:pointer;line-height:1}
+.ai-log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.ai-msg{max-width:86%;padding:10px 13px;border-radius:14px;font-size:14px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word}
+.ai-msg.bot{align-self:flex-start;background:rgba(255,255,255,.07);border:1px solid var(--ln)}
+.ai-msg.me{align-self:flex-end;background:linear-gradient(90deg,#f2620f,#a8330a);color:#fff}
+.ai-chips{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px}
+.ai-chip{font-size:12px;color:var(--ac);background:rgba(255,122,24,.08);border:1px solid var(--ln);border-radius:999px;padding:6px 11px;cursor:pointer;font-family:inherit}
+.ai-form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--ln)}
+.ai-form input{flex:1;min-width:0;background:rgba(255,255,255,.06);border:1px solid var(--ln);border-radius:10px;color:var(--tx);padding:10px 12px;font:inherit}
+.ai-form button{border:0;border-radius:10px;padding:0 14px;color:#fff;background:linear-gradient(90deg,#f2620f,#a8330a);font:700 12px Orbitron,sans-serif;cursor:pointer}
+.ai-note{font-size:11px;color:var(--mut);padding:0 14px 12px}
+@media(prefers-reduced-motion:no-preference){.ai-panel.open{animation:aipop .25s ease}@keyframes aipop{from{opacity:0;transform:translateY(12px)}}}
+.nav-r{display:flex;align-items:center;gap:10px}
+.lang{position:relative}
+.lang-btn{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.06);border:1px solid var(--ln);color:var(--tx);border-radius:10px;padding:9px 12px;cursor:pointer;font:700 12px Orbitron,sans-serif;letter-spacing:.06em}
+.lang-btn svg{width:16px;height:16px}.lang-btn:hover{border-color:var(--ac)}
+.lang-menu{position:absolute;right:0;top:calc(100% + 10px);list-style:none;margin:0;padding:6px;min-width:178px;background:rgba(6,6,8,.97);border:1px solid var(--ln);border-radius:12px;display:none;z-index:60;box-shadow:0 14px 40px rgba(0,0,0,.6)}
+.lang-menu.open{display:block}
+.nav ul.lang-menu{display:none;flex-direction:column;gap:0;margin:0;padding:6px}.nav ul.lang-menu.open{display:block}
+.lang-menu button{display:flex;justify-content:space-between;align-items:center;width:100%;background:none;border:0;color:var(--tx);padding:9px 12px;border-radius:8px;cursor:pointer;font:inherit;font-size:14px;text-align:left}
+.lang-menu button:hover{background:rgba(255,122,24,.1)}
+.lang-menu button[aria-current="true"]{color:var(--ac)}.lang-menu button[aria-current="true"]::after{content:"\2713"}
+.ai-launch em{font-style:normal}
+@media(max-width:520px){.nav .wrap{gap:8px}.logo{font-size:11px;letter-spacing:.08em}.nav-r{gap:6px}.btn.sm{padding:8px 11px;font-size:11px}.lang-btn{padding:8px 9px}}
+
+.side .lang-menu{top:auto;bottom:calc(100% + 10px);left:0;right:auto;min-width:200px}
+.side .lang{width:100%}.side .lang-btn{width:100%;justify-content:center}
+@media(max-width:1060px){.side .lang{width:auto}.side .lang-btn{width:auto}.side .lang-menu{top:calc(100% + 10px);bottom:auto;right:0;left:auto;min-width:178px}}
+</style></head><body>
+<div class="crawl" aria-hidden="true"><div><span>●</span>GEORGIA 20, ALABAMA 17 · FINAL<span>●</span>BOSTON 5, PHILADELPHIA 1 · FINAL<span>●</span>SEATTLE 3, NEW ENGLAND 0 · FINAL<span>●</span>USC 31, PENN STATE 23 · FINAL<span>●</span>NFL<span>●</span>COLLEGE<span>●</span>NBA<span>●</span>NHL<span>●</span>MLB<span>●</span>TENNIS<span>●</span>SOCCER<span>●</span>MMA<span>●</span>CRICKET<span>●</span>OLYMPICS<span>●</span>PICKLEBALL<span>●</span>GEORGIA 20, ALABAMA 17 · FINAL<span>●</span>BOSTON 5, PHILADELPHIA 1 · FINAL<span>●</span>SEATTLE 3, NEW ENGLAND 0 · FINAL<span>●</span>USC 31, PENN STATE 23 · FINAL<span>●</span>NFL<span>●</span>COLLEGE<span>●</span>NBA<span>●</span>NHL<span>●</span>MLB<span>●</span>TENNIS<span>●</span>SOCCER<span>●</span>MMA<span>●</span>CRICKET<span>●</span>OLYMPICS<span>●</span>PICKLEBALL</div></div>
+<header class="nav"><div class="wrap">
+<div class="nl"><a class="nk" href="#sports" data-i18n="m1">sports</a><a class="nk" href="#features" data-i18n="nav_features">Features</a></div>
+<a class="logo grad" href="#top">Odyssey<small>SPORTS</small></a>
+<div class="nr"><a class="nk" href="#watch" data-i18n="nav_watch">Watch</a><a class="nk" href="#how" data-i18n="nav_how">How it works</a>
+<div class="lang"><button id="lang-btn" class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span id="lang-cur">EN</span></button><ul id="lang-menu" class="lang-menu" role="menu"></ul></div>
+<a class="btn sm" href="app/" data-i18n="open_app">Open the app</a></div>
+</div></header>
+
+<section class="hero" id="top" style="background-image:url(videos/hero-poster.jpg)">
+<canvas id="fx" class="fx" aria-hidden="true"></canvas>
+<video autoplay muted loop playsinline preload="metadata" poster="videos/hero-poster.jpg" aria-hidden="true"><source src="videos/hero.mp4" type="video/mp4"></video>
+<div class="shade"></div>
+<div class="hero-in">
+<span class="chip"><i></i><span data-i18n="chip">Scores · News · Stats · Players</span></span>
+<h1><span data-i18n="h1a">All your sports,</span><br><span class="grad" data-i18n="h1b">one place</span></h1>
+<div class="kinetic"><span data-i18n="k1">Everything about</span> <span class="words"><b data-i18n="w1">scores</b><b data-i18n="w2">news</b><b data-i18n="w3">stats</b><b data-i18n="w4">players</b><b data-i18n="w5">teams</b></span></div>
+<div class="boards" aria-hidden="true">
+<div class="board"><div class="bh"><span>NHL</span><b>FINAL</b></div><div class="bt lo"><em>PHILADELPHIA</em><strong>1</strong></div><div class="bt"><em>BOSTON</em><strong>5</strong></div></div>
+<div class="board big"><div class="bh"><span>COLLEGE</span><b>FINAL</b></div><div class="bt lo"><em>ALABAMA</em><strong>17</strong></div><div class="bt"><em>GEORGIA</em><strong>20</strong></div></div>
+<div class="board"><div class="bh"><span>MLS</span><b>FINAL</b></div><div class="bt lo"><em>NEW ENGLAND</em><strong>0</strong></div><div class="bt"><em>SEATTLE</em><strong>3</strong></div></div>
+</div>
+<p class="lead" data-i18n="lead">Scores, news, player stats, and every team's division in one fast page. Search any team or player and see their story.</p>
+<div class="cta"><a class="btn" href="app/" data-i18n="cta1">Open Odyssey Sports</a><a class="btn ghost" href="#watch" data-i18n="cta2">Watch how it works</a></div>
+<div class="readout"><div><b data-count="11">0</b><span data-i18n="m1">sports</span></div><div><b data-count="400" data-plus="1">0</b><span data-i18n="m2">teams and athletes</span></div><div><b data-count="15">0</b><span data-i18n="m3">tabs</span></div></div>
+</div>
+</section>
+
+<main class="wrap">
+<section class="sec" id="sports">
+<div class="sec-h reveal"><div><span class="eyebrow" data-i18n="sc">SPORTS COVERED</span><h2 data-i18n="t1h">Scores for every sport</h2></div><p data-i18n="t1p">A tab for each sport with games split into live, upcoming, and final, plus win-probability bars on upcoming games.</p></div>
+<div class="railwrap reveal"><button class="rb l" type="button" aria-label="Previous">&#8249;</button><div class="rail" id="rail"><a class="pc" href="app/"><i>01</i><b>NFL</b><em data-i18n="w1">scores</em></a><a class="pc" href="app/"><i>02</i><b>College Sports</b><em data-i18n="w1">scores</em></a><a class="pc" href="app/"><i>03</i><b>NBA</b><em data-i18n="w1">scores</em></a><a class="pc" href="app/"><i>04</i><b>NHL</b><em data-i18n="w1">scores</em></a><a class="pc" href="app/"><i>05</i><b>MLB</b><em data-i18n="w1">scores</em></a><a class="pc" href="app/"><i>06</i><b>Tennis</b><em data-i18n="w1">scores</em></a><a class="pc" href="app/"><i>07</i><b>Soccer</b><em data-i18n="w1">scores</em></a><a class="pc" href="app/"><i>08</i><b>MMA</b><em data-i18n="w1">scores</em></a><a class="pc" href="app/"><i>09</i><b>Cricket</b><em data-i18n="w1">scores</em></a><a class="pc" href="app/"><i>10</i><b>Olympics</b><em data-i18n="guide">Guide</em></a><a class="pc" href="app/"><i>11</i><b>Pickleball</b><em data-i18n="guide">Guide</em></a></div><button class="rb r" type="button" aria-label="Next">&#8250;</button></div>
+</section>
+
+<section class="sec" id="features">
+<div class="sec-h reveal"><h2><span data-i18n="f_h2a">What's</span> <span class="grad" data-i18n="f_h2b">inside</span></h2><p data-i18n="f_p">Everything sports fans check, in one place.</p></div>
+<div class="fxp reveal">
+<input type="radio" name="feat" id="f1" checked><input type="radio" name="feat" id="f2"><input type="radio" name="feat" id="f3"><input type="radio" name="feat" id="f4"><input type="radio" name="feat" id="f5">
+<div class="fl"><label for="f1"><span>01</span><b data-i18n="t2h">News</b></label><label for="f2"><span>02</span><b data-i18n="t3h">Player stats</b></label><label for="f3"><span>03</span><b data-i18n="t4h">Team and player search</b></label><label for="f4"><span>04</span><b data-i18n="t5h">Divisions and conferences</b></label><label for="f5"><span>05</span><b data-i18n="t6h">Easy to share</b></label></div>
+<div class="fp">
+<div class="pane p1"><div><h3 data-i18n="t2h">News</h3><p data-i18n="t2p">Short headline summaries with source links and a search bar for stories.</p></div><div class="rv" aria-hidden="true"><div class="mk"><div class="s">COLLEGE</div><div class="h">Georgia at Alabama is the Saturday night showdown</div><div class="ln a"></div><div class="ln b"></div><div class="ln c"></div><div class="s">NBC Sports</div></div></div></div>
+<div class="pane p2"><div><h3 data-i18n="t3h">Player stats</h3><p data-i18n="t3p">Standout player lines and scoring plays from recent games.</p></div><div class="rv" aria-hidden="true"><div class="stat"><b>Fraser Minten</b><span>1 G, 2 A, +3</span></div><div class="stat"><b>JJ Peterka</b><span>2 A, +3</span></div><div class="stat"><b>Dak Prescott</b><span>TD pass, 18 yds</span></div></div></div>
+<div class="pane p3"><div><h3 data-i18n="t4h">Team and player search</h3><p data-i18n="t4p">Tap the magnifying glass, type a name, and get a profile.</p></div><div class="rv" aria-hidden="true"><div class="fake"><div class="in">minten<i></i></div><div class="r"><b>Fraser Minten</b><span>NHL player</span></div><div class="r"><b>Minnesota Wild</b><span>NHL</span></div></div></div></div>
+<div class="pane p4"><div><h3 data-i18n="t5h">Divisions and conferences</h3><p data-i18n="t5p">Every team grouped by division or conference for the NFL, NBA, NHL, MLB, college football, and MLS.</p></div><div class="rv" aria-hidden="true"><div class="tags"><span>AFC East</span><span>NFC North</span><span>Pacific</span><span>Metropolitan</span><span>Big Ten</span><span>SEC</span><span>AL West</span><span>Eastern Conf.</span></div></div></div>
+<div class="pane p5"><div><h3 data-i18n="t6h">Easy to share</h3><p data-i18n="t6p">Copy the link in one tap and send it to friends. It works on phones and desktops.</p></div><div class="rv" aria-hidden="true"><div class="pill"><span>odyssey-sports.app</span><b>Copy link</b></div></div></div>
+</div></div>
+</section>
+
+<section class="sec" id="watch">
+<div class="sec-h reveal"><h2><span data-i18n="w_h2a">Watch and</span> <span class="grad" data-i18n="w_h2b">learn</span></h2><p data-i18n="w_p">Short guides for putting Odyssey Sports on your own site.</p></div>
+<div class="theater reveal">
+<input type="radio" name="vid" id="v1" checked><input type="radio" name="vid" id="v2">
+<div class="tt"><label for="v1" data-i18n="v1h">Put your site online</label><label for="v2" data-i18n="v2h">Build a live scores API</label></div>
+<div class="stage">
+<div class="st s1"><video controls preload="metadata" playsinline poster="videos/netlify-poster.jpg"><source src="videos/netlify-guide.mp4" type="video/mp4"></video><p data-i18n="v1p">A 1-minute guide to hosting Odyssey Sports on Netlify.</p></div>
+<div class="st s2"><video controls preload="metadata" playsinline poster="videos/api-poster.jpg"><source src="videos/api-guide.mp4" type="video/mp4"></video><p data-i18n="v2p">A beginner's guide to live scores on your own site.</p></div>
+</div></div>
+</section>
+
+<section class="sec" id="how">
+<div class="sec-h reveal"><h2><span data-i18n="h_h2a">How it</span> <span class="grad" data-i18n="h_h2b">works</span></h2><p data-i18n="h_p">Three steps from first tap to sharing.</p></div>
+<div class="reveal">
+<details class="acc" open><summary><span>1</span><b data-i18n="s1h">Pick a sport</b></summary><p data-i18n="s1p">Choose a tab along the top to see games and results.</p></details>
+<details class="acc"><summary><span>2</span><b data-i18n="s2h">Search a name</b></summary><p data-i18n="s2p">Use the magnifying glass to jump to any team or player.</p></details>
+<details class="acc"><summary><span>3</span><b data-i18n="s3h">Share it</b></summary><p data-i18n="s3p">Hit Share, copy the link, and send it to your group chat.</p></details>
+</div>
+</section>
+
+<section class="cta2 reveal">
+<video autoplay muted loop playsinline preload="none" aria-hidden="true"><source src="videos/hero.mp4" type="video/mp4"></video>
+<h2 data-i18n="c_h">Ready to check the score?</h2><p data-i18n="c_p">Open Odyssey Sports and see what's on right now.</p>
+<a class="btn" href="app/" data-i18n="open_app">Open the app</a>
+</section>
+</main>
+
+<footer>
+<div class="wrap foot">
+<div><div class="logo grad" style="text-align:left;margin-bottom:10px">Odyssey<small>SPORTS</small></div><p data-i18n="f_p1">Scores, news, player stats, and teams for every sport you follow.</p></div>
+<div><h4 data-i18n="f_h1">Explore</h4><a href="#sports" data-i18n="m1">sports</a><a href="#features" data-i18n="nav_features">Features</a><a href="#watch" data-i18n="nav_watch">Watch</a><a href="#how" data-i18n="nav_how">How it works</a></div>
+<div><h4 data-i18n="f_h2">Get started</h4><a href="app/" data-i18n="open_app">Open the app</a><a href="#watch" data-i18n="f_l4">Hosting guide</a></div>
+</div>
+<div class="word" aria-hidden="true">ODYSSEY</div>
+<div class="legal" data-i18n="legal_b">Live scores refresh every two minutes while the app is open.</div>
+</footer>
+<script>
+(function(){document.documentElement.classList.add('js');
+var els=document.querySelectorAll('.reveal');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')})}else{
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.1});els.forEach(function(e){io.observe(e)})}
+function pauseOff(sel,box){var v=document.querySelector(sel),b=document.querySelector(box);if(v&&b&&'IntersectionObserver' in window)new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){v.play&&v.play().catch(function(){})}else{v.pause&&v.pause()}})},{threshold:.05}).observe(b)}
+pauseOff('.hero video','.hero');pauseOff('.cta2 video','.cta2');
+var rail=document.getElementById('rail'),L=document.querySelector('.rb.l'),R=document.querySelector('.rb.r');
+if(rail&&L&&R){L.onclick=function(){rail.scrollBy({left:-480,behavior:'smooth'})};R.onclick=function(){rail.scrollBy({left:480,behavior:'smooth'})}}
+document.querySelectorAll('input[name="vid"]').forEach(function(r){r.addEventListener('change',function(){document.querySelectorAll('.stage video').forEach(function(v){v.pause()})})});
+})();
+(function(){var c=document.getElementById('fx');if(!c||!c.getContext)return;var x=c.getContext('2d'),W=0,H=0,dpr=Math.min(2,window.devicePixelRatio||1),vis=true,run=false,t0=performance.now(),reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function size(){var r=c.getBoundingClientRect();W=r.width;H=r.height;c.width=Math.max(1,W*dpr);c.height=Math.max(1,H*dpr);x.setTransform(dpr,0,0,dpr,0,0)}
+size();window.addEventListener('resize',size);
+function glow(px,py,r,col){var g=x.createRadialGradient(px,py,0,px,py,r);g.addColorStop(0,col);g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(px-r,py-r,r*2,r*2)}
+function loop(now){var a=reduce?0:((now-t0)/8000)*Math.PI*2,m=Math.max(W,H);
+x.fillStyle='#000';x.fillRect(0,0,W,H);
+glow(W*.22+Math.cos(a)*W*.12,H*.3+Math.sin(a)*H*.12,m*.5,'rgba(255,122,24,.40)');
+glow(W*.8+Math.cos(a+2.1)*W*.1,H*.3+Math.sin(a+2.1)*H*.14,m*.45,'rgba(150,155,165,.30)');
+glow(W*.5+Math.cos(a+4.2)*W*.15,H*.85+Math.sin(a+4.2)*H*.08,m*.5,'rgba(80,84,94,.38)');
+[['#ff7a18',34,0,.82],['#c9ccd2',28,2,.87],['#6f86b8',24,4,.92]].forEach(function(w){x.beginPath();for(var px=0;px<=W;px+=8){var py=H*w[3]+w[1]*Math.sin(px/130+a+w[2])+14*Math.sin(px/57-2*a);if(px)x.lineTo(px,py);else x.moveTo(px,py)}
+x.strokeStyle=w[0];x.lineWidth=3;x.shadowColor=w[0];x.shadowBlur=14;x.stroke();x.shadowBlur=0});
+var cx=W*.9,cy=H*.38,R=Math.min(W,H)*.13,gr=x.createLinearGradient(cx-R,cy,cx+R,cy);gr.addColorStop(0,'#ff7a18');gr.addColorStop(.5,'#c9ccd2');gr.addColorStop(1,'#6f86b8');if(W>=720){
+x.lineWidth=5;x.strokeStyle=gr;x.beginPath();x.arc(cx,cy,R,0,Math.PI*2);x.stroke();
+x.fillStyle='rgba(240,240,242,.9)';x.beginPath();x.arc(cx,cy,R*.27,0,Math.PI*2);x.fill();
+x.fillStyle='#fff';x.beginPath();x.arc(cx+R*Math.cos(a-.8),cy+R*Math.sin(a-.8),R*.08,0,Math.PI*2);x.fill();}
+if(!reduce&&vis)requestAnimationFrame(loop);else run=false}
+run=true;requestAnimationFrame(loop);
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis&&!run&&!reduce){run=true;requestAnimationFrame(loop)}}).observe(c.parentNode);
+var v=document.querySelector('.hero video');
+if(v){v.addEventListener('playing',function(){v.classList.add('on')});if(!v.paused&&v.readyState>2)v.classList.add('on')}
+})();
+(function(){var els=document.querySelectorAll('[data-count]');if(!els.length)return;
+function go(el){var to=+el.getAttribute('data-count'),plus=el.getAttribute('data-plus'),t0=performance.now();
+function step(n){var p=Math.min(1,(n-t0)/1200),e=1-Math.pow(1-p,3);el.textContent=Math.round(to*e)+(p>=1&&plus?'+':'');if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.textContent=e.getAttribute('data-count')+(e.getAttribute('data-plus')?'+':'')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){go(x.target);io.unobserve(x.target)}})},{threshold:.5});els.forEach(function(e){io.observe(e)})})();
+
+
+
+</script>
+<button id="ai-launch" class="ai-launch" type="button" aria-label="Open Sporto"><span>AI</span><em data-i18n="ai_ask">Ask Sporto</em></button>
+<div id="ai-panel" class="ai-panel" role="dialog" aria-label="Sporto">
+<div class="ai-head"><b>Sporto</b><i>AI</i><button id="ai-close" type="button" aria-label="Close">&times;</button></div>
+<div id="ai-log" class="ai-log"></div>
+<div class="ai-chips"><button class="ai-chip" type="button" data-i18n="ai_c1">What can I do here?</button><button class="ai-chip" type="button" data-i18n="ai_c2">What is a money line?</button><button class="ai-chip" type="button" data-i18n="ai_c3">How do I look up a player?</button></div>
+<form id="ai-form" class="ai-form"><input id="ai-in" data-i18n-ph="ai_ph" placeholder="Ask a question" autocomplete="off" maxlength="300"><button type="submit" data-i18n="ai_send">Send</button><button id="ai-stop" type="button" style="display:none" data-i18n="ai_stop">Stop</button></form>
+<div class="ai-note" data-i18n="ai_note">AI can make mistakes. It can't see live scores or odds, and it doesn't give betting advice.</div>
+</div>
+<script>
+(function(){var MODE='api',RULES="You are Sporto, a friendly assistant on the Odyssey Sports website. Odyssey Sports is a free web app that shows scores, news, player stats, team divisions and conferences, and a search for teams and players, covering the NFL, college sports (football scores, basketball once the season starts, and a list of every NCAA sport), the NBA, NHL, MLB, tennis, soccer (Premier League, La Liga, MLS), MMA, and cricket, plus a list of every Olympic sport and a pickleball guide. Olympics and pickleball are reference tabs with no live scores. How it works: tabs along the top (News, Stats, Divisions, and one per sport); a magnifying-glass button opens search for teams and players; a refresh button reloads; a Share button copies the link. The version of the app opened from this page shows a snapshot of scores that is refreshed on request. The self-hosted version can refresh live scores, DraftKings money lines that ESPN shows, and news from ESPN every 2 minutes. This website also has short guide videos about putting the site online and building a live scores API. There is a separate app called Odyssey Fantasy for private fantasy leagues with friends. Rules: Keep answers short and plain, 1 to 4 sentences unless the person asks for more. You cannot see live scores, injuries, or odds, so for anything current, tell the person to check the app. Never tell anyone to place a bet. You may explain what betting terms like money line mean in neutral terms. If you are not sure, say so instead of guessing. Do not claim features that are not listed here. Be friendly and use no emojis.";
+var $=function(i){return document.getElementById(i)};
+var launch=$('ai-launch'),panel=$('ai-panel'),log=$('ai-log'),form=$('ai-form'),input=$('ai-in'),stop=$('ai-stop');
+if(!launch)return;
+var turns=[],busy=false,ctl=null,sample=null;
+function add(role,text){var d=document.createElement('div');d.className='ai-msg '+role;d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+function setBusy(b){busy=b;input.disabled=b;stop.style.display=b?'inline-block':'none';if(!b)input.focus()}
+launch.onclick=function(){panel.classList.toggle('open');if(panel.classList.contains('open'))input.focus()};
+$('ai-close').onclick=function(){panel.classList.remove('open')};
+add('bot',"Hi! I'm Sporto, an AI assistant. Ask me how to use the app, what a sports term means, or how to put the site online.").setAttribute('data-i18n','ai_hi');
+function TT(k,d){return window.__t?window.__t(k,d):d}
+if(MODE==='sample'){if(window.claude&&claude.use){claude.use('sample').then(function(s){sample=s;if(!s)launch.style.display='none'}).catch(function(){launch.style.display='none'})}else{launch.style.display='none'}}
+function trim(){turns=turns.slice(-8);while(turns.length&&turns[0].role!=='user')turns.shift()}
+function ask(q){q=String(q).trim();if(!q||busy)return;add('me',q);turns.push({role:'user',content:q});trim();var bubble=add('bot',TT('ai_think','Thinking...'));setBusy(true);ctl=new AbortController();
+function fail(msg){bubble.textContent=msg;turns.pop()}
+if(MODE==='sample'){
+if(!sample){fail('The helper is not available here.');setBusy(false);return}
+sample([{role:'user',content:RULES+'\n\nThe visitor is reading the site in '+(window.__langName||'English')+'. Reply in that language unless they write in a different language.\n\nContinue the conversation below as Sporto. Reply to the last message only.'}].concat(turns),{cache:false,modelTier:'quick',signal:ctl.signal,onText:function(o){bubble.textContent=o.text;log.scrollTop=log.scrollHeight}})
+.then(function(r){bubble.textContent=r.text||'...';turns.push({role:'assistant',content:r.text||'...'})})
+.catch(function(e){var c=e&&e.code;fail(c==='not_granted'?'You chose not to allow the helper. Reload the page to try again.':c==='cancelled'?'Stopped.':c==='rate_limited'?'Too many questions at once. Please wait a moment.':TT('ai_err','Sorry, the helper had a problem. Try again in a moment.'))})
+.then(function(){setBusy(false)})
+}else{
+fetch('/.netlify/functions/helper',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:turns,lang:window.__lang||'en'}),signal:ctl.signal})
+.then(function(r){return r.ok?r.json():Promise.reject(r.status)})
+.then(function(d){bubble.textContent=d.reply;turns.push({role:'assistant',content:d.reply})})
+.catch(function(s){fail(s===429?'Too many questions at once. Please wait a moment.':TT('ai_nc','The helper is not connected yet.'))})
+.then(function(){setBusy(false)})}}
+stop.onclick=function(){if(ctl)ctl.abort()};
+form.onsubmit=function(e){e.preventDefault();var v=input.value;input.value='';ask(v)};
+document.querySelectorAll('.ai-chip').forEach(function(b){b.onclick=function(){panel.classList.add('open');ask(b.textContent)}});
+})();
+</script>
+<script>
+(function(){
+var I={"es": {"title": "Odyssey Sports – Resultados, noticias y estadísticas de todos los deportes", "nav_features": "Funciones", "nav_watch": "Videos", "nav_how": "Cómo funciona", "open_app": "Abrir la app", "chip": "Resultados · Noticias · Estadísticas · Jugadores", "h1a": "Todos tus deportes,", "h1b": "en un solo lugar", "k1": "Todo sobre", "w1": "resultados", "w2": "noticias", "w3": "estadísticas", "w4": "jugadores", "w5": "equipos", "lead": "Resultados, noticias, estadísticas de jugadores y la división de cada equipo en una sola página rápida. Busca cualquier equipo o jugador y conoce su historia.", "cta1": "Abrir Odyssey Sports", "cta2": "Mira cómo funciona", "m1": "deportes", "m2": "equipos y atletas", "m3": "pestañas", "b1a": "Busca cualquier", "b1b": "jugador", "b2a": "Resultados por", "b2b": "deporte", "f_h2a": "Qué hay", "f_h2b": "dentro", "f_p": "Todo lo que los fans del deporte consultan, en un solo lugar.", "t1h": "Resultados de todos los deportes", "t1p": "Una pestaña por deporte con los partidos divididos en en vivo, próximos y finalizados, además de barras de probabilidad de victoria en los próximos partidos.", "sc": "DEPORTES CUBIERTOS", "t2h": "Noticias", "t2p": "Resúmenes breves de titulares con enlaces a las fuentes y una barra de búsqueda para las noticias.", "t3h": "Estadísticas de jugadores", "t3p": "Líneas destacadas de jugadores y jugadas de anotación de partidos recientes.", "t4h": "Búsqueda de equipos y jugadores", "t4p": "Toca la lupa, escribe un nombre y obtén un perfil.", "t5h": "Divisiones y conferencias", "t5p": "Cada equipo agrupado por división o conferencia para la NFL, NBA, NHL, MLB, fútbol americano universitario y MLS.", "t6h": "Fácil de compartir", "t6p": "Copia el enlace con un toque y envíalo a tus amigos. Funciona en teléfonos y computadoras.", "w_h2a": "Mira y", "w_h2b": "aprende", "w_p": "Guías breves para poner Odyssey Sports en tu propio sitio.", "v1h": "Pon tu sitio en línea", "v1p": "Una guía de 1 minuto para alojar Odyssey Sports en Netlify.", "v2h": "Crea una API de resultados en vivo", "v2p": "Una guía para principiantes sobre resultados en vivo en tu propio sitio.", "n_h": "¿Listo para probarlo?", "n_p": "Abre la app y busca un equipo o jugador.", "h_h2a": "Cómo", "h_h2b": "funciona", "h_p": "Tres pasos desde el primer toque hasta compartir.", "s1h": "Elige un deporte", "s1p": "Elige una pestaña en la parte superior para ver partidos y resultados.", "s2h": "Busca un nombre", "s2p": "Usa la lupa para ir a cualquier equipo o jugador.", "s3h": "Compártelo", "s3p": "Toca Compartir, copia el enlace y envíalo a tu grupo de chat.", "c_h": "¿Listo para ver el marcador?", "c_p": "Abre Odyssey Sports y mira qué está pasando ahora mismo.", "f_p1": "Resultados, noticias, estadísticas de jugadores y equipos de todos los deportes que sigues.", "f_h1": "Explorar", "f_h2": "Empezar", "f_l4": "Guía de alojamiento", "legal_a": "Los resultados y estadísticas son una instantánea y se actualizan cuando se solicita.", "legal_b": "Los resultados en vivo se actualizan cada dos minutos mientras la app está abierta.", "ai_ask": "Pregunta a Sporto", "ai_hi": "¡Hola! Soy Sporto, un asistente de IA. Pregúntame cómo usar la app, qué significa un término deportivo o cómo poner el sitio en línea.", "ai_c1": "¿Qué puedo hacer aquí?", "ai_c2": "¿Qué es una línea de dinero?", "ai_c3": "¿Cómo busco a un jugador?", "ai_ph": "Haz una pregunta", "ai_send": "Enviar", "ai_stop": "Detener", "ai_note": "La IA puede cometer errores. No puede ver resultados ni cuotas en vivo, y no da consejos de apuestas.", "ai_think": "Pensando...", "ai_nc": "El asistente aún no está conectado.", "ai_err": "Lo siento, el asistente tuvo un problema. Inténtalo de nuevo en un momento.", "guide": "Guía"}, "fr": {"title": "Odyssey Sports – Scores, actualités et statistiques pour tous les sports", "nav_features": "Fonctionnalités", "nav_watch": "Vidéos", "nav_how": "Comment ça marche", "open_app": "Ouvrir l'app", "chip": "Scores · Actualités · Stats · Joueurs", "h1a": "Tous vos sports,", "h1b": "au même endroit", "k1": "Tout sur les", "w1": "scores", "w2": "actualités", "w3": "stats", "w4": "joueurs", "w5": "équipes", "lead": "Scores, actualités, statistiques des joueurs et division de chaque équipe sur une seule page rapide. Recherchez n'importe quelle équipe ou joueur et découvrez son histoire.", "cta1": "Ouvrir Odyssey Sports", "cta2": "Voir comment ça marche", "m1": "sports", "m2": "équipes et athlètes", "m3": "onglets", "b1a": "Cherchez n'importe quel", "b1b": "joueur", "b2a": "Scores par", "b2b": "sport", "f_h2a": "Ce qu'il y a", "f_h2b": "à l'intérieur", "f_p": "Tout ce que les fans de sport consultent, au même endroit.", "t1h": "Les scores de tous les sports", "t1p": "Un onglet par sport avec les matchs classés en direct, à venir et terminés, plus des barres de probabilité de victoire pour les matchs à venir.", "sc": "SPORTS COUVERTS", "t2h": "Actualités", "t2p": "De courts résumés de titres avec liens vers les sources et une barre de recherche.", "t3h": "Stats des joueurs", "t3p": "Les meilleures performances et actions de marquage des matchs récents.", "t4h": "Recherche d'équipes et de joueurs", "t4p": "Touchez la loupe, tapez un nom et obtenez un profil.", "t5h": "Divisions et conférences", "t5p": "Chaque équipe classée par division ou conférence pour la NFL, la NBA, la NHL, la MLB, le football américain universitaire et la MLS.", "t6h": "Facile à partager", "t6p": "Copiez le lien d'une seule touche et envoyez-le à vos amis. Fonctionne sur téléphone et ordinateur.", "w_h2a": "Regardez et", "w_h2b": "apprenez", "w_p": "De courts guides pour mettre Odyssey Sports sur votre propre site.", "v1h": "Mettez votre site en ligne", "v1p": "Un guide d'une minute pour héberger Odyssey Sports sur Netlify.", "v2h": "Créez une API de scores en direct", "v2p": "Un guide pour débutants sur les scores en direct sur votre site.", "n_h": "Prêt à essayer ?", "n_p": "Ouvrez l'app et cherchez une équipe ou un joueur.", "h_h2a": "Comment ça", "h_h2b": "marche", "h_p": "Trois étapes, du premier toucher jusqu'au partage.", "s1h": "Choisissez un sport", "s1p": "Choisissez un onglet en haut pour voir les matchs et les résultats.", "s2h": "Cherchez un nom", "s2p": "Utilisez la loupe pour aller à n'importe quelle équipe ou joueur.", "s3h": "Partagez", "s3p": "Touchez Partager, copiez le lien et envoyez-le à votre groupe de discussion.", "c_h": "Prêt à voir le score ?", "c_p": "Ouvrez Odyssey Sports et voyez ce qui se passe en ce moment.", "f_p1": "Scores, actualités, stats des joueurs et équipes de tous les sports que vous suivez.", "f_h1": "Explorer", "f_h2": "Commencer", "f_l4": "Guide d'hébergement", "legal_a": "Les scores et statistiques sont un instantané, actualisé sur demande.", "legal_b": "Les scores en direct s'actualisent toutes les deux minutes tant que l'app est ouverte.", "ai_ask": "Demander à Sporto", "ai_hi": "Salut ! Je suis Sporto, un assistant IA. Demandez-moi comment utiliser l'app, ce que signifie un terme sportif ou comment mettre le site en ligne.", "ai_c1": "Que puis-je faire ici ?", "ai_c2": "Qu'est-ce qu'une cote moneyline ?", "ai_c3": "Comment chercher un joueur ?", "ai_ph": "Posez une question", "ai_send": "Envoyer", "ai_stop": "Arrêter", "ai_note": "L'IA peut se tromper. Elle ne voit pas les scores ni les cotes en direct et ne donne pas de conseils de paris.", "ai_think": "Réflexion...", "ai_nc": "L'assistant n'est pas encore connecté.", "ai_err": "Désolé, l'assistant a eu un problème. Réessayez dans un instant.", "guide": "Guide"}, "pt": {"title": "Odyssey Sports – Placares, notícias e estatísticas de todos os esportes", "nav_features": "Recursos", "nav_watch": "Vídeos", "nav_how": "Como funciona", "open_app": "Abrir o app", "chip": "Placares · Notícias · Estatísticas · Jogadores", "h1a": "Todos os seus esportes,", "h1b": "em um só lugar", "k1": "Tudo sobre", "w1": "placares", "w2": "notícias", "w3": "estatísticas", "w4": "jogadores", "w5": "times", "lead": "Placares, notícias, estatísticas de jogadores e a divisão de cada time em uma página rápida. Busque qualquer time ou jogador e veja a história dele.", "cta1": "Abrir o Odyssey Sports", "cta2": "Veja como funciona", "m1": "esportes", "m2": "times e atletas", "m3": "abas", "b1a": "Busque qualquer", "b1b": "jogador", "b2a": "Placares por", "b2b": "esporte", "f_h2a": "O que há", "f_h2b": "por dentro", "f_p": "Tudo o que os fãs de esporte consultam, em um só lugar.", "t1h": "Placares de todos os esportes", "t1p": "Uma aba para cada esporte, com os jogos divididos em ao vivo, próximos e finalizados, além de barras de probabilidade de vitória nos próximos jogos.", "sc": "ESPORTES COBERTOS", "t2h": "Notícias", "t2p": "Resumos curtos de manchetes com links para as fontes e uma barra de busca.", "t3h": "Estatísticas de jogadores", "t3p": "Destaques de jogadores e lances de pontuação dos jogos recentes.", "t4h": "Busca de times e jogadores", "t4p": "Toque na lupa, digite um nome e veja o perfil.", "t5h": "Divisões e conferências", "t5p": "Cada time agrupado por divisão ou conferência na NFL, NBA, NHL, MLB, futebol americano universitário e MLS.", "t6h": "Fácil de compartilhar", "t6p": "Copie o link com um toque e envie aos amigos. Funciona em celulares e computadores.", "w_h2a": "Assista e", "w_h2b": "aprenda", "w_p": "Guias curtos para colocar o Odyssey Sports no seu próprio site.", "v1h": "Coloque seu site no ar", "v1p": "Um guia de 1 minuto para hospedar o Odyssey Sports na Netlify.", "v2h": "Crie uma API de placares ao vivo", "v2p": "Um guia para iniciantes sobre placares ao vivo no seu site.", "n_h": "Pronto para experimentar?", "n_p": "Abra o app e busque um time ou jogador.", "h_h2a": "Como", "h_h2b": "funciona", "h_p": "Três passos, do primeiro toque até o compartilhamento.", "s1h": "Escolha um esporte", "s1p": "Escolha uma aba no topo para ver jogos e resultados.", "s2h": "Busque um nome", "s2p": "Use a lupa para ir a qualquer time ou jogador.", "s3h": "Compartilhe", "s3p": "Toque em Compartilhar, copie o link e envie para o seu grupo.", "c_h": "Pronto para ver o placar?", "c_p": "Abra o Odyssey Sports e veja o que está rolando agora.", "f_p1": "Placares, notícias, estatísticas de jogadores e times de todos os esportes que você acompanha.", "f_h1": "Explorar", "f_h2": "Começar", "f_l4": "Guia de hospedagem", "legal_a": "Os placares e estatísticas são um instantâneo, atualizado sob demanda.", "legal_b": "Os placares ao vivo são atualizados a cada dois minutos enquanto o app está aberto.", "ai_ask": "Pergunte ao Sporto", "ai_hi": "Oi! Eu sou o Sporto, um assistente de IA. Pergunte como usar o app, o que significa um termo esportivo ou como colocar o site no ar.", "ai_c1": "O que posso fazer aqui?", "ai_c2": "O que é uma moneyline?", "ai_c3": "Como busco um jogador?", "ai_ph": "Faça uma pergunta", "ai_send": "Enviar", "ai_stop": "Parar", "ai_note": "A IA pode cometer erros. Ela não vê placares nem odds ao vivo e não dá conselhos de apostas.", "ai_think": "Pensando...", "ai_nc": "O assistente ainda não está conectado.", "ai_err": "Desculpe, o assistente teve um problema. Tente novamente em instantes.", "guide": "Guia"}, "de": {"title": "Odyssey Sports – Ergebnisse, News und Statistiken für jede Sportart", "nav_features": "Funktionen", "nav_watch": "Videos", "nav_how": "So funktioniert's", "open_app": "App öffnen", "chip": "Ergebnisse · News · Statistiken · Spieler", "h1a": "Alle deine Sportarten,", "h1b": "an einem Ort", "k1": "Alles über", "w1": "Ergebnisse", "w2": "News", "w3": "Statistiken", "w4": "Spieler", "w5": "Teams", "lead": "Ergebnisse, News, Spielerstatistiken und die Division jedes Teams auf einer schnellen Seite. Suche ein beliebiges Team oder einen Spieler und sieh seine Geschichte.", "cta1": "Odyssey Sports öffnen", "cta2": "So funktioniert's ansehen", "m1": "Sportarten", "m2": "Teams und Athleten", "m3": "Tabs", "b1a": "Suche jeden", "b1b": "Spieler", "b2a": "Ergebnisse nach", "b2b": "Sportart", "f_h2a": "Was", "f_h2b": "drinsteckt", "f_p": "Alles, was Sportfans nachschauen, an einem Ort.", "t1h": "Ergebnisse für jede Sportart", "t1p": "Ein Tab pro Sportart, mit Spielen geteilt in live, kommend und beendet, plus Siegwahrscheinlichkeits-Balken bei kommenden Spielen.", "sc": "ABGEDECKTE SPORTARTEN", "t2h": "News", "t2p": "Kurze Schlagzeilen-Zusammenfassungen mit Quellenlinks und einer Suchleiste.", "t3h": "Spielerstatistiken", "t3p": "Herausragende Spielerleistungen und Punkteaktionen aus aktuellen Spielen.", "t4h": "Team- und Spielersuche", "t4p": "Tippe auf die Lupe, gib einen Namen ein und erhalte ein Profil.", "t5h": "Divisionen und Conferences", "t5p": "Jedes Team gruppiert nach Division oder Conference für NFL, NBA, NHL, MLB, College Football und MLS.", "t6h": "Einfach zu teilen", "t6p": "Kopiere den Link mit einem Tipp und schicke ihn an Freunde. Funktioniert auf Handy und Computer.", "w_h2a": "Ansehen und", "w_h2b": "lernen", "w_p": "Kurze Anleitungen, um Odyssey Sports auf deine eigene Website zu bringen.", "v1h": "Bring deine Website online", "v1p": "Eine 1-Minuten-Anleitung zum Hosten von Odyssey Sports auf Netlify.", "v2h": "Baue eine Live-Ergebnisse-API", "v2p": "Eine Anfängeranleitung für Live-Ergebnisse auf deiner Website.", "n_h": "Bereit zum Ausprobieren?", "n_p": "Öffne die App und suche ein Team oder einen Spieler.", "h_h2a": "So", "h_h2b": "funktioniert's", "h_p": "Drei Schritte vom ersten Tippen bis zum Teilen.", "s1h": "Wähle eine Sportart", "s1p": "Wähle oben einen Tab, um Spiele und Ergebnisse zu sehen.", "s2h": "Suche einen Namen", "s2p": "Nutze die Lupe, um zu jedem Team oder Spieler zu springen.", "s3h": "Teile es", "s3p": "Tippe auf Teilen, kopiere den Link und schicke ihn in deine Gruppe.", "c_h": "Bereit für den Spielstand?", "c_p": "Öffne Odyssey Sports und sieh, was gerade läuft.", "f_p1": "Ergebnisse, News, Spielerstatistiken und Teams für jede Sportart, der du folgst.", "f_h1": "Entdecken", "f_h2": "Loslegen", "f_l4": "Hosting-Anleitung", "legal_a": "Ergebnisse und Statistiken sind eine Momentaufnahme und werden auf Anfrage aktualisiert.", "legal_b": "Live-Ergebnisse werden alle zwei Minuten aktualisiert, solange die App geöffnet ist.", "ai_ask": "Frag Sporto", "ai_hi": "Hallo! Ich bin Sporto, ein KI-Assistent. Frag mich, wie die App funktioniert, was ein Sportbegriff bedeutet oder wie du die Website online bringst.", "ai_c1": "Was kann ich hier tun?", "ai_c2": "Was ist eine Moneyline?", "ai_c3": "Wie suche ich einen Spieler?", "ai_ph": "Stell eine Frage", "ai_send": "Senden", "ai_stop": "Stopp", "ai_note": "KI kann Fehler machen. Sie sieht keine Live-Ergebnisse oder Quoten und gibt keine Wettberatung.", "ai_think": "Denke nach...", "ai_nc": "Der Assistent ist noch nicht verbunden.", "ai_err": "Entschuldigung, beim Assistenten ist ein Problem aufgetreten. Versuche es gleich noch einmal.", "guide": "Leitfaden"}, "zh": {"title": "Odyssey Sports – 所有运动的比分、新闻和数据", "nav_features": "功能", "nav_watch": "视频", "nav_how": "使用方法", "open_app": "打开应用", "chip": "比分 · 新闻 · 数据 · 球员", "h1a": "你的所有运动，", "h1b": "一站搞定", "k1": "一切关于", "w1": "比分", "w2": "新闻", "w3": "数据", "w4": "球员", "w5": "球队", "lead": "比分、新闻、球员数据和每支球队的分区，尽在一个快速页面。搜索任何球队或球员，了解他们的故事。", "cta1": "打开 Odyssey Sports", "cta2": "看看如何使用", "m1": "项运动", "m2": "球队和运动员", "m3": "个标签页", "b1a": "搜索任意", "b1b": "球员", "b2a": "按运动查看", "b2b": "比分", "f_h2a": "里面有", "f_h2b": "什么", "f_p": "体育迷关心的一切，尽在一处。", "t1h": "每项运动的比分", "t1p": "每项运动一个标签页，比赛分为进行中、即将开始和已结束，即将开始的比赛还有胜率条。", "sc": "覆盖的运动", "t2h": "新闻", "t2p": "简短的头条摘要，附来源链接和新闻搜索栏。", "t3h": "球员数据", "t3p": "近期比赛中的亮眼球员数据和得分回放。", "t4h": "球队和球员搜索", "t4p": "点按放大镜，输入名字，即可查看资料。", "t5h": "分区与联盟", "t5p": "NFL、NBA、NHL、MLB、大学橄榄球和 MLS 的每支球队按分区或联盟分组。", "t6h": "分享很简单", "t6p": "一键复制链接并发给朋友。手机和电脑都能用。", "w_h2a": "观看并", "w_h2b": "学习", "w_p": "简短指南，教你把 Odyssey Sports 放到自己的网站上。", "v1h": "让你的网站上线", "v1p": "1 分钟指南：在 Netlify 上托管 Odyssey Sports。", "v2h": "构建实时比分 API", "v2p": "面向初学者的指南：在自己的网站上显示实时比分。", "n_h": "准备试试吗？", "n_p": "打开应用，搜索一支球队或一名球员。", "h_h2a": "使用", "h_h2b": "方法", "h_p": "从第一次点按到分享，只需三步。", "s1h": "选择一项运动", "s1p": "点按顶部的标签页，查看比赛和结果。", "s2h": "搜索名字", "s2p": "用放大镜直达任何球队或球员。", "s3h": "分享出去", "s3p": "点按分享，复制链接，发到你的群聊。", "c_h": "准备好查看比分了吗？", "c_p": "打开 Odyssey Sports，看看现在正在发生什么。", "f_p1": "你关注的每项运动的比分、新闻、球员数据和球队。", "f_h1": "探索", "f_h2": "开始使用", "f_l4": "托管指南", "legal_a": "比分和数据是某一时刻的快照，按需更新。", "legal_b": "应用打开期间，实时比分每两分钟更新一次。", "ai_ask": "问问 Sporto", "ai_hi": "你好！我是 Sporto，一个 AI 助手。你可以问我如何使用应用、体育术语是什么意思，或如何让网站上线。", "ai_c1": "我在这里能做什么？", "ai_c2": "什么是独赢盘口（money line）？", "ai_c3": "如何查找球员？", "ai_ph": "提个问题", "ai_send": "发送", "ai_stop": "停止", "ai_note": "AI 可能会出错。它看不到实时比分或赔率，也不提供投注建议。", "ai_think": "思考中…", "ai_nc": "助手尚未连接。", "ai_err": "抱歉，助手出了点问题。请稍后再试。", "guide": "指南"}, "ja": {"title": "Odyssey Sports – あらゆるスポーツのスコア、ニュース、スタッツ", "nav_features": "機能", "nav_watch": "動画", "nav_how": "使い方", "open_app": "アプリを開く", "chip": "スコア · ニュース · スタッツ · 選手", "h1a": "すべてのスポーツを、", "h1b": "ひとつの場所で", "k1": "すべてがわかる", "w1": "スコア", "w2": "ニュース", "w3": "スタッツ", "w4": "選手", "w5": "チーム", "lead": "スコア、ニュース、選手スタッツ、各チームのディビジョンを1つの高速ページに。好きなチームや選手を検索して、その物語をチェック。", "cta1": "Odyssey Sportsを開く", "cta2": "使い方を見る", "m1": "スポーツ", "m2": "チームと選手", "m3": "タブ", "b1a": "どんな選手も", "b1b": "検索", "b2a": "スポーツ別の", "b2b": "スコア", "f_h2a": "中身は", "f_h2b": "こちら", "f_p": "スポーツファンがチェックするものを、ひとつの場所に。", "t1h": "すべてのスポーツのスコア", "t1p": "スポーツごとにタブがあり、試合は「ライブ」「予定」「終了」に分類。予定の試合には勝率バーも表示します。", "sc": "対応スポーツ", "t2h": "ニュース", "t2p": "ソースへのリンク付きの短い見出し要約と、記事の検索バー。", "t3h": "選手スタッツ", "t3p": "最近の試合での活躍した選手の成績と得点シーン。", "t4h": "チーム・選手検索", "t4p": "虫眼鏡をタップして名前を入力すると、プロフィールが表示されます。", "t5h": "ディビジョンとカンファレンス", "t5p": "NFL、NBA、NHL、MLB、カレッジフットボール、MLSの各チームをディビジョンまたはカンファレンスごとに表示。", "t6h": "かんたんシェア", "t6p": "ワンタップでリンクをコピーして友だちに送れます。スマホでもパソコンでも使えます。", "w_h2a": "見て", "w_h2b": "学ぶ", "w_p": "Odyssey Sportsをあなたのサイトに設置するための短いガイド。", "v1h": "サイトを公開しよう", "v1p": "NetlifyでOdyssey Sportsをホスティングする1分ガイド。", "v2h": "ライブスコアAPIを作ろう", "v2p": "自分のサイトでライブスコアを使うための初心者向けガイド。", "n_h": "試してみませんか？", "n_p": "アプリを開いて、チームや選手を検索しましょう。", "h_h2a": "使い方は", "h_h2b": "3ステップ", "h_p": "最初のタップからシェアまで、たった3ステップ。", "s1h": "スポーツを選ぶ", "s1p": "上部のタブを選んで、試合と結果を見ましょう。", "s2h": "名前で検索", "s2p": "虫眼鏡で、どのチームや選手にもすぐ移動できます。", "s3h": "シェアする", "s3p": "シェアをタップしてリンクをコピーし、グループチャットに送りましょう。", "c_h": "スコアを確認しませんか？", "c_p": "Odyssey Sportsを開いて、今の状況をチェック。", "f_p1": "あなたが追いかけるすべてのスポーツのスコア、ニュース、選手スタッツ、チーム。", "f_h1": "探索", "f_h2": "はじめる", "f_l4": "ホスティングガイド", "legal_a": "スコアとスタッツはスナップショットで、リクエストに応じて更新されます。", "legal_b": "アプリを開いている間、ライブスコアは2分ごとに更新されます。", "ai_ask": "Sportoに質問", "ai_hi": "こんにちは！AIアシスタントのSportoです。アプリの使い方、スポーツ用語の意味、サイトの公開方法など、なんでも聞いてください。", "ai_c1": "ここで何ができますか？", "ai_c2": "マネーラインとは？", "ai_c3": "選手の探し方は？", "ai_ph": "質問してください", "ai_send": "送信", "ai_stop": "停止", "ai_note": "AIは間違えることがあります。ライブスコアやオッズは見られず、ベッティングのアドバイスもしません。", "ai_think": "考え中…", "ai_nc": "アシスタントはまだ接続されていません。", "ai_err": "申し訳ありません。アシスタントに問題が発生しました。少し待ってからもう一度お試しください。", "guide": "ガイド"}},LANGS=[["en", "English", "English"], ["es", "Español", "Spanish"], ["fr", "Français", "French"], ["pt", "Português", "Portuguese"], ["de", "Deutsch", "German"], ["zh", "中文", "Chinese (Simplified)"], ["ja", "日本語", "Japanese"]],KEY='odyssey-lang',cur='en',EN_TITLE=document.title;
+function stored(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+function save(c){try{localStorage.setItem(KEY,c)}catch(e){}}
+function detect(){var l=navigator.languages||[navigator.language||'en'];for(var i=0;i<l.length;i++){var p=String(l[i]).toLowerCase().slice(0,2);if(I[p])return p}return 'en'}
+function t(k,d){var x=I[cur];return (x&&x[k])||d}
+function name(c){for(var i=0;i<LANGS.length;i++)if(LANGS[i][0]===c)return LANGS[i][2];return 'English'}
+function apply(c){if(c!=='en'&&!I[c])c='en';cur=c;document.documentElement.lang=c;var d=I[c]||null;
+document.querySelectorAll('[data-i18n]').forEach(function(el){var k=el.getAttribute('data-i18n');if(!el.hasAttribute('data-en'))el.setAttribute('data-en',el.textContent);el.textContent=(d&&d[k])||el.getAttribute('data-en')});
+document.querySelectorAll('[data-i18n-ph]').forEach(function(el){var k=el.getAttribute('data-i18n-ph');if(!el.hasAttribute('data-en'))el.setAttribute('data-en',el.placeholder);el.placeholder=(d&&d[k])||el.getAttribute('data-en')});
+document.title=(d&&d.title)||EN_TITLE;
+var cu=document.getElementById('lang-cur');if(cu)cu.textContent=c.toUpperCase();
+document.querySelectorAll('#lang-menu button').forEach(function(b){if(b.getAttribute('data-code')===c)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});
+window.__lang=c;window.__langName=name(c);window.__t=t}
+var menu=document.getElementById('lang-menu'),btn=document.getElementById('lang-btn');
+if(menu&&btn){LANGS.forEach(function(L){var li=document.createElement('li');li.setAttribute('role','none');var b=document.createElement('button');b.type='button';b.setAttribute('role','menuitem');b.setAttribute('data-code',L[0]);b.textContent=L[1];b.onclick=function(){apply(L[0]);save(L[0]);close()};li.appendChild(b);menu.appendChild(li)});
+function close(){menu.classList.remove('open');btn.setAttribute('aria-expanded','false')}
+btn.onclick=function(e){e.stopPropagation();var o=menu.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false')};
+document.addEventListener('click',function(e){if(!e.target.closest('.lang'))close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close()})}
+apply(stored()||detect());
+})();
+</script>
+</body></html>
